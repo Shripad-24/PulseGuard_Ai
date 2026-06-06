@@ -9,7 +9,7 @@
 **PulseGuard** is an AI-powered cardiac pre-screening system designed to analyze heart sound recordings and detect potential abnormalities at an early stage.
 
 It combines **Machine Learning + Deep Learning** to:
-
+ 
 * Detect abnormal heart sounds
 * Classify cardiac conditions
 * Predict severity
